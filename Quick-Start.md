@@ -1,9 +1,9 @@
 # MNIST Classification
-To show how Nearist works, we will run through a provided source code example which performs k-Nearest Neighbors classification of the MNIST dataset. 
+As a quick introduction to the Nearist platform, we will run through a provided source code example which performs k-Nearest Neighbors classification of the MNIST hand written digit dataset. 
 
 ## Obtaining Access
 
-In order to access a Nearist appliance server you will need the following, which are provided by speaking with a Nearist representative:
+In order to access a Nearist appliance server you will need the following items, which are provided by speaking with a Nearist representative:
 
 1. An API key. 
 2. A reservation time. Your API key will only work during an active reservation.
@@ -21,7 +21,7 @@ The dataset consists of four files in HDF5 format, all of which can be downloade
   <tr>  <td>y_test.h5</td>          <td>10000 x 1</td>     <td>int</td>    <td>0.1 MB</td>  <td>Labels (0 - 9) for test images.</td>  </tr>
 </table>
 
-The training vectors are what we will be performing the k-NN search on, so these are the vectors which must be loaded into the Nearist appliance. The file 'X_train_uint8.h5' is _already stored_ on the hard disk of your Nearist appliance, so you do not need to download it to your own computer. 
+The training vectors are what we will be performing the k-NN search on, so these are the vectors which must be loaded into the Nearist appliance. The file 'X_train_uint8.h5' is _already stored_ on the hard disk of your reserved Nearist appliance, so you do not need to download it to your own computer. 
 
 The other three files need to be downloaded to your computer and stored in `/nearist/python/examples/data/`
 
