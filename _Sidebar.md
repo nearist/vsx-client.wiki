@@ -1,11 +1,18 @@
 # Tutorial
-Quick Start
-Examples
-API Basics
-Dataset Management
-Distance Metrics
+[Quick Start](https://github.com/nearist/nearist/wiki/Quick-Start)
+
+[Examples](https://github.com/nearist/nearist/wiki/Examples)
+
+[API Basics](https://github.com/nearist/nearist/wiki/API-Basics)
+
+[Dataset Management](https://github.com/nearist/nearist/wiki/Dataset-Management)
+
+[Distance Metrics](https://github.com/nearist/nearist/wiki/Distance-Metrics)
+
 Float-to-Integer Mapping
 
 # Benchmarks
+
 Brute Force Benchmarks
+
 ANN Benchmarks
