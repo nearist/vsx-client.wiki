@@ -15,7 +15,7 @@ Float-to-Integer Mapping
 
 # Distance Metrics
 
-L1 versus L2
+[L1 versus L2](https://github.com/nearist/nearist/wiki/L1-versus-L2)
 
 L1 versus Cosine
 
