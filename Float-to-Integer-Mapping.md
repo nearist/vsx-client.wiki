@@ -1,6 +1,6 @@
 ## Introduction
 
-This page discusses why Nearist hardware uses integer data for vector comparisons instead of floating point data. We also show that mapping data to integer values does not significantly impact the accuracy as long as an appropriate mapping function was chosen. Lastly, we provide general recommendations about how to choose a mapping function to convert your floating point data into integer data.
+This page discusses why Nearist hardware uses integer data for vector comparisons instead of floating point data. We show that mapping floating point data to integer values does not significantly impact the accuracy as long as an appropriate mapping function is chosen. We also provide general recommendations about how to choose a mapping function to convert your floating point data into integer data.
 
 ## Why Use Integers?
 
@@ -186,7 +186,7 @@ Nearist's <a href="https://github.com/nearist/nearist/tree/master/datasets/word
 
 ## Summary
 
-We have show that converting floating point data to integer data for use on Nearist hardware does not significantly impact the accuracy of similarity searches provided the appropriate mapping function is used. Of course, there are plenty of transformation functions that you can use to help ensure your data is evenly distributed across a discrete integer range, but the ones discussed in this post should provide a useful starting point. In summary, for:
+We have show that converting floating point data to integer data for use on Nearist hardware does not significantly impact the accuracy of similarity searches provided the appropriate mapping function is used. Of course, there are plenty of transformation functions that you can use to help ensure your data is evenly distributed across a discrete integer range, but the ones discussed in this post should provide a useful starting point. In summary, before transforming your data you should look at the distribution of values. Then, for:
 <ul>
  	<li><strong>Skewed data</strong>, try using something similar to the logarithmic mapping function.</li>
  	<li><strong>Uniformly distributed data</strong>, try using the linear mapping function.</li>
