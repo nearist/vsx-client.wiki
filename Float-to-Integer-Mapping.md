@@ -114,7 +114,7 @@ In some cases, however, the data values are not evenly distributed, and a non-li
 
 &nbsp;
 
-LOGARITHMIC MAPPING
+## Logarithmic Mapping
 
 The logarithmic transformation scales data logarithmically and maps the log-transformed data onto a new range.
 
@@ -150,7 +150,7 @@ Nearist's <a href="https://github.com/nearist/nearist/tree/master/datasets/MNIS
 </table>
 &nbsp;
 
-LOGISTIC MAPPING
+## Logistic Mapping
 
 The logistic transformation scales data via the logistic function and maps the transformed data onto a new range.
 
@@ -184,7 +184,7 @@ Nearist's <a href="https://github.com/nearist/nearist/tree/master/datasets/word
 </table>
 &nbsp;
 
-SUMMARY
+## Summary
 
 We have show that converting floating point data to integer data for use on Nearist hardware does not significantly impact the accuracy of similarity searches provided the appropriate mapping function is used. Of course, there are plenty of transformation functions that you can use to help ensure your data is evenly distributed across a discrete integer range, but the ones discussed in this post should provide a useful starting point. In summary, for:
 <ul>
