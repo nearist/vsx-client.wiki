@@ -11,7 +11,7 @@
 
 [Distance Metrics](https://github.com/nearist/nearist/wiki/Distance-Metrics)
 
-Float-to-Integer Mapping
+[Float-to-Integer Mapping](https://github.com/nearist/nearist/wiki/Float-to-Integer-Mapping)
 
 # Distance Metrics
 
