@@ -11,44 +11,29 @@ For example, in this experiment, we compare the performance of floating point MN
 <table>
 <tbody>
 <tr>
-<th>Metric</th>
-<th>Algorithm</th>
-<th>Accuracy</th>
+<th>Benchmark</th>
+<th>32-bit float</th>
+<th>8-bit int</th>
 </tr>
 <tr>
-<td>Floating Point, L2</td>
-<td>KNN, k=10</td>
-<td>98.41%</td>
+<td>MNIST</td>
+<td>95.5%</td>
+<td>95.6%</td>
 </tr>
 <tr>
-<td>Floating Point, L1</td>
-<td>KNN, k=10</td>
-<td>98.46%</td>
+<td>word2vec analogies</td>
+<td>75.5%</td>
+<td>75.7%</td>
 </tr>
 <tr>
-<td>uint8, L1</td>
-<td>KNN, k=10</td>
-<td>98.51%</td>
+<td>Reuters Text</td>
+<td>94.5%</td>
+<td>94.5%</td>
 </tr>
 <tr>
-<td>uint8, L2</td>
-<td>KNN, k=10</td>
-<td>98.51%</td>
-</tr>
-<tr>
-<td>Floating Point, Cosine</td>
-<td>KNN, k=10</td>
-<td>98.42%</td>
-</tr>
-<tr>
-<td>L2-Normalized Floating point, L1</td>
-<td>KNN, k=10</td>
-<td>98.45%</td>
-</tr>
-<tr>
-<td>L2-Normalized uint8, L1</td>
-<td>KNN, k=10</td>
-<td>98.46%</td>
+<td>CIFAR-10</td>
+<td>93%</td>
+<td>94%</td>
 </tr>
 </tbody>
 </table>
