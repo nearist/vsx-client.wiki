@@ -17,13 +17,13 @@ For example, in this experiment, we compare the performance of floating point MN
 </tr>
 <tr>
 <td>MNIST</td>
-<td>95.5%</td>
-<td>95.6%</td>
+<td>98.5%</td>
+<td>98.5%</td>
 </tr>
 <tr>
 <td>word2vec analogies</td>
-<td>75.5%</td>
-<td>75.7%</td>
+<td>73.6%</td>
+<td>73.7%</td>
 </tr>
 <tr>
 <td>Reuters Text</td>
