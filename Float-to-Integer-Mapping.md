@@ -27,12 +27,12 @@ For example, in this experiment, we compare the performance of floating point MN
 </tr>
 <tr>
 <td>Reuters Text</td>
-<td>94.5%</td>
-<td>94.5%</td>
+<td>93.6%</td>
+<td>93.0%</td>
 </tr>
 <tr>
 <td>CIFAR-10</td>
-<td>93%</td>
+<td>94%</td>
 <td>94%</td>
 </tr>
 </tbody>
