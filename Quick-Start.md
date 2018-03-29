@@ -9,6 +9,13 @@ In order to access a Nearist appliance server you will need the following items,
 2. A reservation time. Your API key will only work during an active reservation.
 3. The IP address of your reserved appliance.
 
+## Installing the API
+You can install the client libraries with pip:
+
+`pip install nearist`
+
+or by cloning the repository and adding the /python/src/ directory to your PYTHONPATH.
+
 ## Obtaining the Dataset
 We have already generated the dataset for this example by applying a Convolutional Neural Network to extract 1,024 component feature vectors for all 65,000 images in the MNIST dataset.
 
