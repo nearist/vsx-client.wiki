@@ -7,6 +7,8 @@
 
 [API Basics](https://github.com/nearist/nearist/wiki/API-Basics)
 
+[Hardware Performance](https://github.com/nearist/nearist/wiki/Hardware-Performance)
+
 [Dataset Management](https://github.com/nearist/nearist/wiki/Dataset-Management)
 
 [Distance Metrics](https://github.com/nearist/nearist/wiki/Distance-Metrics)
