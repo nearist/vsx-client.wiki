@@ -26,4 +26,5 @@ We currently have the following examples implemented for you to inspect and try:
 
 * [MNIST](https://github.com/nearist/nearist/tree/master/python/examples/MNIST) - k-NN classification of hand-written digits.
 * [word2vec Analogies Test](https://github.com/nearist/nearist/tree/master/python/examples/word2vec_analogies) - Analogy completion using 1-NN searches on Google's pre-trained word2vec model.
+* [Wikipedia Similarity Search](https://github.com/nearist/nearist/tree/master/python/examples/wikipedia_search) - Search Wikipedia for articles which are conceptually similar to a given article.
 
