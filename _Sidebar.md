@@ -19,7 +19,7 @@
 
 [L1 versus L2](https://github.com/nearist/nearist/wiki/L1-versus-L2)
 
-L1 versus Cosine
+[L1 versus Cosine](https://github.com/nearist/nearist/wiki/L1-versus-Cosine)
 
 # Benchmarks
 
