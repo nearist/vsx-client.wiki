@@ -10,4 +10,6 @@ When using the Cosine similarity for comparing or sorting distance values (as wi
 
 Given that L2 provides the same results order, and that the L1 distance is a good approximation for L2, it follows that L1 can be a good approximation for cosine similarity.
 
+## Experimental Results
+In our experiments on the MNIST dataset with different distance metrics [here](https://github.com/nearist/nearist/tree/master/benchmarks/MNIST), we found that the Cosine distance achieved 98.42% accuracy, while L1 achieved 98.45%.
 
